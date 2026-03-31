@@ -5,6 +5,7 @@ Why pay for PiShock when you can Do It Yourself for a fraction of the price.
 
 # Buy List
 
+* [CaiXianlin Shocker](https://wiki.openshock.org/hardware/shockers/caixianlin)
 
 * 1x [433MHz RF Wireless Transceiver Kit](https://www.aliexpress.us/item/2251832634295432.html)
 
